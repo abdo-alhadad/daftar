@@ -230,10 +230,6 @@ const PAGE = `<!doctype html>
   <div class="chips" id="chips"></div>
   <div class="grid" id="grid"></div>
 
-  <footer>
-    ديمو للعرض بس · الوصفات وهمية ومفيش أي بيانات شخصية<br>
-    HTML + CSS + JavaScript عادي · Cloudflare Worker + D1
-  </footer>
 </div>
 
 <div class="sheet" id="sheet" style="display:none">
