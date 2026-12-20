@@ -5,4 +5,4 @@ compatibility_date = "2024-11-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "daftar"
-database_id = "PLACEHOLDER"
+database_id = "84a3cb65-3132-4dac-9a40-1256e884c2cb"
