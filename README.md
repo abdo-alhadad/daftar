@@ -10,7 +10,7 @@ collected or stored: no phone numbers, no emails, no user accounts.
 
 - Screenshot: [screenshot.png](screenshot.png)
 - Demo video: [demo.mp4](demo.mp4)
-- Live demo: not published yet. It runs locally with `wrangler dev` (see below).
+- Live demo: https://daftar.maracana-coffee.workers.dev/
 
 ![Daftar recipe notebook](screenshot.png)
 
