@@ -1,3 +1,5 @@
+**Live:** https://daftar.maracana-coffee.workers.dev/
+
 # دفتر · Daftar — recipe notebook demo
 
 A small recipe notebook. Each recipe card shows the cuisine, the time it takes, the ingredients and
